@@ -310,7 +310,7 @@ public class StartScreen extends JPanel {
             popup.setBorder(BorderFactory.createLineBorder(new Color(0x68749A)));
             for (BoardTheme theme : themes) {
                 JMenuItem item = new JMenuItem(theme.name());
-                item.setForeground(TEXT); item.setBackground(new Color(0x171B36));
+                item.setForeground(MUTED); item.setBackground(new Color(0x171B36));
                 item.setFont(new Font("SansSerif", Font.PLAIN, 12));
                 item.setBorder(new EmptyBorder(8, 12, 8, 12));
                 item.addActionListener(e -> {
